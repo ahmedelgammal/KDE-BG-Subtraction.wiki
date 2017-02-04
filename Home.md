@@ -1,4 +1,6 @@
-Welcome to the KDE-BG-Subtraction wiki!
+# Nonparametric Background Subtraction using Kernel Density Estimation
+## KDE Background Subtraction
+
 
 In video surveillance systems, stationary cameras are typically used to monitor activities at outdoor or indoor sites. Since the cameras are stationary, the detection of moving objects can be achieved by comparing each new frame with a representation of the scene background. This process is called background subtraction and the scene representation is called the background model. Typically, background subtraction forms the first stage in automated visual surveillance systems. Results from background subtraction are used for further processing, such as tracking targets and understanding events.
 
